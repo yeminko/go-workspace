@@ -1,0 +1,12 @@
+# Go build and test outputs
+/04-01-pointers
+*.exe
+*.test
+*.out
+coverage.*
+
+# Local editor and workspace files
+.vscode/
+.idea/
+*.swp
+*.swo

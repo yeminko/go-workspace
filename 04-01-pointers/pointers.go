@@ -5,14 +5,17 @@ import "fmt"
 func main() {
 	age := 32
 
-	agePointer := &age
+	var agePointer *int
+
+	agePointer = &age
 
 	fmt.Println("Age: ", age)
 
-	adultYears := getAdultYear(age)
-	fmt.Println("Adult Year: ", adultYears)
+	getAdultYear(agePointer)
+	fmt.Println("Adult Year : ", age)
 }
 
-func getAdultYear(age int) int {
-	return age - 18
+func getAdultYear(age *int) {
+	// return *age - 18
+	*age = *age - 18
 }
